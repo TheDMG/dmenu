@@ -1,0 +1,11 @@
+# dmenu build files
+*.o
+dmenu
+stest
+
+# Patch backup files
+*.orig
+*.rej
+
+# Editor backups
+*~
